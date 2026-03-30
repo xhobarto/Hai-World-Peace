@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Wish for World Peace</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #003366;
+            --ocean-blue: #0077be;
+            --sky-blue: #87ceeb;
+            --soft-white: #f4f7f6;
+            --glass-bg: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #001f3f 0%, #003366 50%, #0077be 100%);
+            color: white;
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            background: radial-gradient(circle at center, rgba(135, 206, 235, 0.1) 0%, transparent 70%);
+        }
+
+        .dove-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 600px;
+            color: var(--sky-blue);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .quote-section {
+            text-align: center;
+            font-style: italic;
+            margin-bottom: 100px;
+        }
+
+        .quote-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .quote-card:hover {
+            transform: scale(1.02);
+        }
+
+        .wish-section {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 60px;
+            border-radius: 30px;
+            text-align: center;
+        }
+
+        .wish-input-container {
+            margin-top: 30px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        input[type="text"] {
+            padding: 15px 25px;
+            border-radius: 30px;
+            border: none;
+            width: 300px;
+            font-size: 1rem;
+            outline: none;
+        }
+
+        button {
+            padding: 15px 35px;
+            border-radius: 30px;
+            border: none;
+            background: var(--sky-blue);
+            color: var(--primary-blue);
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        #wish-display {
+            margin-top: 40px;
+            min-height: 50px;
+            font-weight: 300;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        .peace-symbol {
+            fill: white;
+            width: 100px;
+            margin-bottom: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .container { padding: 40px 20px; }
+            input[type="text"] { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="dove-icon">🕊️</div>
+        <h1>May Peace Prevail on Earth</h1>
+        <p class="subtitle">A collective wish for harmony, kindness, and a world without borders of hatred.</p>
+    </header>
+
+    <div class="container">
+        <section class="quote-section">
+            <div class="quote-card">
+                <p style="font-size: 1.5rem; margin-bottom: 15px;">
+                    "Peace begins with a smile."
+                </p>
+                <p style="font-weight: bold; color: var(--sky-blue);">— Mother Teresa</p>
+            </div>
+        </section>
+
+        <section class="wish-section">
+            <svg class="peace-symbol" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm1-13h-2v4.41L7.29 14.7l1.42 1.42L12 12.83l3.29 3.29 1.42-1.42-3.71-3.29V7z" style="display:none"/>
+                <!-- Peace Symbol SVG Path -->
+                <path d="M12,2C6.477,2,2,6.477,2,12c0,5.523,4.477,10,10,10s10-4.477,10-10C22,6.477,17.523,2,12,2z M12,4c4.418,0,8,3.582,8,8 c0,1.524-0.426,2.949-1.162,4.159l-5.838-5.838V4.332C13.56,4.117,12.795,4,12,4s-1.56,0.117-2.99,0.332v5.989L3.172,16.159 C2.436,14.949,2,13.524,2,12C2,7.582,5.582,4,12,4z M12,20c-0.804,0-1.579-0.121-3.007-0.337l5.372-5.372l5.372,5.372 C18.304,19.832,13.504,20,12,20z M4.628,17.841l5.372-5.372v7.194C8.56,19.883,6.236,19.167,4.628,17.841z M14,19.663v-7.194 l5.372,5.372C17.764,19.167,15.44,19.883,14,19.663z"/>
+            </svg>
+            <h2>Send Your Wish to the World</h2>
+            <p>Every thought of peace contributes to a more harmonious future.</p>
+            
+            <div class="wish-input-container">
+                <input type="text" id="wishInput" placeholder="I wish for...">
+                <button onclick="sendWish()">Send Light</button>
+            </div>
+            <div id="wish-display"></div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Global Peace Initiative | United in Blue</p>
+        <p style="margin-top: 10px; font-size: 0.8rem;">Let there be light, let there be hope.</p>
+    </footer>
+
+    <script>
+        const wishes = [
+            "Endless kindness for all living beings.",
+            "A world where every child feels safe.",
+            "Dialogue over conflict, always.",
+            "Unity in our beautiful diversity.",
+            "The healing of old wounds between nations."
+        ];
+
+        function sendWish() {
+            const input = document.getElementById('wishInput');
+            const display = document.getElementById('wish-display');
+            
+            if (input.value.trim() !== "") {
+                display.style.opacity = 0;
+                setTimeout(() => {
+                    display.innerHTML = `<p style="font-size: 1.2rem; color: #87ceeb;">✨ Your wish: "${input.value}" has been sent to the universe. ✨</p>`;
+                    display.style.opacity = 1;
+                    input.value = "";
+                }, 300);
+            } else {
+                alert("Please type a wish for the world.");
+            }
+        }
+
+        // Randomly cycle background quotes/wishes
+        setInterval(() => {
+            if (document.getElementById('wishInput').value === "") {
+                const display = document.getElementById('wish-display');
+                const randomWish = wishes[Math.floor(Math.random() * wishes.length)];
+                display.style.transition = "opacity 1s";
+                display.style.opacity = 0;
+                setTimeout(() => {
+                    display.innerHTML = `<p style="opacity: 0.6">Global Echo: "${randomWish}"</p>`;
+                    display.style.opacity = 1;
+                }, 1000);
+            }
+        }, 5000);
+    </script>
+</body>
+</html>
